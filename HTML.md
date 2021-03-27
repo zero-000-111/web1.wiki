@@ -21,11 +21,11 @@ HTML(Hyper Text - 링크 Markup Language - 정보를 구조적으로 표현 가�
 
 ### (5) 공백
 - 기본적으로 한칸 이상의 공백 무시 (아래 세 코드 결과는 동일)
-- "<h1>Hello, HTML</h1>"
-- "<h1>Hello,       HTML</h1>"
-- "<h1>Hello, 
+    <h1>Hello, HTML</h1>
+<h1>Hello,       HTML</h1>"
+<h1>Hello, 
      HTML
-  </h1>"
+  </h1>
 ### (6) 기본 구조
 
 `<!DOCTYPE html> 바라우저에 문서가 어느 버전으로 작성되었는지 브라우저에 알려주는 역할
