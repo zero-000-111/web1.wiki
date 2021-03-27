@@ -23,14 +23,14 @@ HTML(Hyper Text - 링크 Markup Language - 정보를 구조적으로 표현 가�
 - 기본적으로 한칸 이상의 공백 무시 (아래 세 코드 결과는 동일)
 ```
 <h1>Hello, HTML</h1>
-<h1>Hello,       HTML</h1>"
+<h1>Hello,       HTML</h1>
 <h1>Hello, 
      HTML
 </h1>
 ```
 ### (6) 기본 구조
-
-`<!DOCTYPE html> 바라우저에 문서가 어느 버전으로 작성되었는지 브라우저에 알려주는 역할
+```
+<!DOCTYPE html> 바라우저에 문서가 어느 버전으로 작성되었는지 브라우저에 알려주는 역할
                 웹표준과 관련
 <html lang="ko"> 
   <head>        문서의 기본 설정을 선언하는 태그나 외부 파일을 연결하는 역할을 하는 태그
@@ -40,5 +40,6 @@ HTML(Hyper Text - 링크 Markup Language - 정보를 구조적으로 표현 가�
   <body>
     <h1>Hello, HTML</h1>
   </body>
-</html>`
+</html>
+```
 # 2. HTML 태그
