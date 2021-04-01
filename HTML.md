@@ -30,17 +30,7 @@ HTML(Hyper Text - 링크 Markup Language - 정보를 구조적으로 표현 가�
 ```
 ### (6) 기본 구조
 ```
-<!DOCTYPE html> 바라우저에 문서가 어느 버전으로 작성되었는지 브라우저에 알려주는 역할
-                웹표준과 관련
-<html lang="ko"> 
-  <head>        문서의 기본 설정을 선언하는 태그나 외부 파일을 연결하는 역할을 하는 태그
-    <meta charset="UTF-8">
-    <title>HTML</title> 
-  </head>
-  <body>
-    <h1>Hello, HTML</h1>
-  </body>
-</html>
+ 
 ```
 # 2. HTML 태그
 
