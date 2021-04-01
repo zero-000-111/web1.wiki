@@ -99,7 +99,7 @@ This is second paragraph.
     <dd> 언더독 효과 설명</dd>
 </dl>
 ```
-###이미지(Image)
+### 이미지(Image)
 - 문서에 이미지를 삽입한다
 - src: 이미지 경로를 지정한다 / 상대경로 = ./(현재폴더) , ../(상위폴더), folder/(하위폴더) <-> 절대경로 = 전체 경로 기입(파일/웹페이지)
 - alt: 이미지의 대체 텍스트를 입력한다
@@ -114,4 +114,28 @@ This is second paragraph.
 ```
 <img src="./pizza.jpg" alt="피자" witdth="400">
 ```
+### 표(Table)
+- `<td>, <th>`: 데이터 셀
+- `<tr>`: 행
+- `<table>`: 표
+```
+3행 4열 테이블
+<table>
+  <tr>
+    <td></td><td></td><td></td><td></td>
+  </tr>
+  <tr>
+    <td></td><td></td><td></td><td></td>
+  </tr>
+  <tr>
+    <td></td><td></td><td></td><td></td>
+  </tr>
+</table>  => css로 추가적인 표현을 해야 함
+```
+#### 관련 태그
+- `<caption>`:표의 제목, table태그의 자식으로 가장 위에 선언
+- `<thead>`: 제목행을 그룹 , 자식으로 `<th>`를 사용하여 굵게 나타남
+- `<tfoot>`: 바닥행을 그룹 , 보통 내용의 합계를 나타날 때 사용 , table 태그 안에 tbody 태그 보다 먼저 선언되어도 표 마지막 줄에 표시
+- `<tbody>`: 본문행을 그룹
+
 
