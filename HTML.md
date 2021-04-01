@@ -137,5 +137,34 @@ This is second paragraph.
 - `<thead>`: 제목행을 그룹 , 자식으로 `<th>`를 사용하여 굵게 나타남
 - `<tfoot>`: 바닥행을 그룹 , 보통 내용의 합계를 나타날 때 사용 , table 태그 안에 tbody 태그 보다 먼저 선언되어도 표 마지막 줄에 표시
 - `<tbody>`: 본문행을 그룹
+```
+<table>
+    <caption>Monthly Savings</caption>
+    <thead>
+       <tr>
+          <th>Month</th>
+          <th>Savings</th>
+       </tr>
+    <tfoot>
+       <tr>
+          <td>Sum</td>
+          <td>$180</td>
+       </tr>
+    </tfoot>
+    <tbody>
+       <tr>
+         <td>January</td>
+         <td>$100</td>
+       </tr>
+       <tr>
+         <td>Febuary</td>
+         <td>$80</td>
+       </tr>
+    </tbody>
+</table>
+```
+#### 관련 속성
+- colspan: 셀을 가로방향으로 병합 `<td colspan="2"></td>`: 셀 2개를 합쳐서 1개 인것 처럼 사용
+- rowspan: 셀을 세로방향으로 병합
 
 
