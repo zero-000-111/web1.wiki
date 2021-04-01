@@ -158,6 +158,6 @@ This is second paragraph.
 - rowspan: 셀을 세로방향으로 병합
 ### 폼 관련 요소(Form)
 - 서버에 데이터를 전달하기 위한 요소
-- `<Input type="">': 속성값 -> text, password, radio, checkbox, file, image, submit, reset, button
+- `<Input type="">`: 속성값 -> text, password, radio, checkbox, file, image, submit, reset, button
 <input type="text">
 
