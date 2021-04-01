@@ -62,11 +62,55 @@ This is second paragraph.
 -`<s></s>`<s>: 글자에 중간선을 표현한다   
 ### 앵커(Anchor)
 - 다른 문서로 이동할 수 있는 링크를 생성한다
-- href(hyper reference): 링크의 목적지가 되는  URL을 지정한다 / 꼭 링크가 아니어도 #id 와 같이 특정 엘레멘트로 이동 가능
+- href(hyper reference): 링크의 목적지가 되는  URL을 지정한다 / 꼭 링크가 아니어도 #id(내부링크)와 같이 특정 엘레멘트로 이동 가능
 - target: 링크된 리소를 어디에 표시할지를 나타냅니다 (속성값: _self(기본값), _blank(새로운 탭/창으로 이동), _parent, _top)
 - 참고 사이트: developer.mozilla / MDN web docs
 ```
 <a href="http://www.naver.com/" target="_blank">네이버</a>
 ```
+### 의미없이 요소를 묶기 위한 태그(Container)
+- 별다른 의미없이 다른 목적으로 필요할 때 사용한다
+- `<div>`: block-level / 한줄을 다 채워서 표현됨
+- `<span>`:inline-level / 라인위에 표현됨 
+```
+<div>
+    <span> Lorem </span> ipsum dolor sit.
+</div>
+```
+### 리스트(ul, ol, dl)
+- 중첩 가능 / 이때 ul or ol 태그의 자식으로는 li만 올 수 있다(div, span 안됨)
+- `<ul>`(unordered list): 순서가 없는 리스트
+- `<ol>`(ordered list): 순서가 있는 리스트
+```
+<ul or ol>
+   <li>내용a</li>
+   <li>내용b<li>
+   <li>내용c</li>
+</ul or ol>
+```
+-`<dl>`: description list로 용어를 설명하는 리스트
+-`<dt>`: definition term로 용어를 구분한다
+- `<dd>`: defitnition description로 용어의 정의를 나타낸다
+```
+<dl>
+    <dt>리플리 증후군</dt>
+    <dd> 증후군 설명</dd>
+    <dt>언더독 효과</dt>
+    <dd> 언더독 효과 설명</dd>
+</dl>
+```
+###이미지(Image)
+- 문서에 이미지를 삽입한다
+- src: 이미지 경로를 지정한다 / 상대경로 = ./(현재폴더) , ../(상위폴더), folder/(하위폴더) <-> 절대경로 = 전체 경로 기입(파일/웹페이지)
+- alt: 이미지의 대체 텍스트를 입력한다
+- width/height: 이미지의 크기를 지정한다 / 보통 css 사용하지만 크기를 고정시켜야 한다면 기능적 측면에서 속성 사용이 유용할 수 있음
+<b>img 종류</b>
+ <ol>
+    <li> gif: 색상 제한적이지만 욕량 작고, 애니메이션과 투명 이미지 가능</li>
+    <li> jpg: 높은 압축률과 자연스러운 색상표현 가능, 사진이나 일반적인 그림에 사용</li>
+    <li> png: jpg와 비교했을 때, 이미지 손실이 없고 투명과 반투명 모두 지원</li>
+ </ol>
 
-w
+```
+<img src="./pizza.jpg" alt="피자" witdth="400">
+```
