@@ -60,3 +60,13 @@ This is second paragraph.
 -`<i></<i>>`<i>: 글자를 이탤릭체로 표현한다   
 -`<u></u>`<u>: 글자에 밑줄을 표현한다   
 -`<s></s>`<s>: 글자에 중간선을 표현한다   
+### 앵커(Anchor)
+- 다른 문서로 이동할 수 있는 링크를 생성한다
+- href(hyper reference): 링크의 목적지가 되는  URL을 지정한다 / 꼭 링크가 아니어도 #id 와 같이 특정 엘레멘트로 이동 가능
+- target: 링크된 리소를 어디에 표시할지를 나타냅니다 (속성값: _self(기본값), _blank(새로운 탭/창으로 이동), _parent, _top)
+- 참고 사이트: developer.mozilla / MDN web docs
+```
+<a href="http://www.naver.com/" target="_blank">네이버</a>
+```
+
+w
