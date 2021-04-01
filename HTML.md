@@ -156,5 +156,8 @@ This is second paragraph.
 #### 관련 속성
 - colspan: 셀을 가로방향으로 병합 `<td colspan="2"></td>`: 셀 2개를 합쳐서 1개 인것 처럼 사용
 - rowspan: 셀을 세로방향으로 병합
-
+### 폼 관련 요소(Form)
+- 서버에 데이터를 전달하기 위한 요소
+- `<Input type="">': 속성값 -> text, password, radio, checkbox, file, image, submit, reset, button
+<input type="text">
 
