@@ -158,6 +158,15 @@ This is second paragraph.
 - rowspan: 셀을 세로방향으로 병합
 ### 폼 관련 요소(Form)
 - 서버에 데이터를 전달하기 위한 요소
-- `<Input type="">`: 속성값 -> text, password, radio, checkbox, file, image, submit, reset, button
-<input type="text">
+- `<Input type="" placeholder=""(값을 입력하기 전에 노출되는 값)>`:   
+ type 속성값 -> text, password, radio, checkbox, file, image, submit, reset, button   
+- radio와 checkbox 에 경우 name 속성을 통해 같은 속성의 버튼임을 표현
+```
+남자 <input type="radio" name="gender"> 여자 <input type="radio" name="gender">  => 하나 누르면 다른쪽 취소됨
+```
+- checkbox는 중복 체크 가능
+- radio 나 checkbox에 checked 속성 부여하면 체크된 상태로 표시됨   
+`<input type="checkbox" checked>`
+
+
 
