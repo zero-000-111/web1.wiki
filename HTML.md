@@ -43,3 +43,20 @@ HTML(Hyper Text - 링크 Markup Language - 정보를 구조적으로 표현 가�
 </html>
 ```
 # 2. HTML 태그
+
+### 제목(Heading)
+- 문서 내에 제목을 표현할 때 사용한다   
+`<h1></h1>`
+### 단락과 개행(Paragraph, Linebreak)   
+```
+<p> This is first paragraph </p>
+<p>
+This is second paragraph. <br>
+This is second paragraph.
+</p>
+```
+### 택스트 관련 태그들(B, I, U, S)   
+-<b>: 글자를 굴게 표현한다 
+-<i>: 글자를 이탤릭체로 표현한다
+-<u>: 글자에 밑줄을 표현한다
+-<s>: 글자에 중간선을 표현한다
