@@ -160,13 +160,77 @@ This is second paragraph.
 - 서버에 데이터를 전달하기 위한 요소
 - `<Input type="" placeholder=""(값을 입력하기 전에 노출되는 값)>`:   
  type 속성값 -> text, password, radio, checkbox, file, image, submit, reset, button   
+radio/checkbox   
 - radio와 checkbox 에 경우 name 속성을 통해 같은 속성의 버튼임을 표현
 ```
 남자 <input type="radio" name="gender"> 여자 <input type="radio" name="gender">  => 하나 누르면 다른쪽 취소됨
 ```
 - checkbox는 중복 체크 가능
 - radio 나 checkbox에 checked 속성 부여하면 체크된 상태로 표시됨   
-`<input type="checkbox" checked>`
-
-
-
+`<input type="checkbox" checked>`   
+file   
+- 컴퓨터에 있는 파일 첨부에서 서버에 올릴 때 사용   
+reset
+- 값을 초기 상태로 변경   
+button   
+- 개발자가 커스텀해서 사용해야 하는 기본 버튼 생성
+- image도 동작이 동일하나 src 속성을 통해 이미지 삽입 가능
+### Select 요소
+- 몇개의 선택지를 노출시키고 그중 하나를 고르도록 함
+- selected 속성을 통해 초기 선택 지정 가능
+```
+<select>
+    <option>서울</option>
+    <option>경기</option>
+    <option>강원</option>
+</select>  => 필터 펼치듯이 리스트 노출되면서 하나 선택 가능
+```
+### Textarea 요소
+- 여러 줄 텍스트 입력자
+```
+<textarea col="30" rows="5" placeholder="여기에 적어주세요">   => col/row 속성으로 영문 기준 줄 당 30글자 5줄 적을 수 있게 설정됨
+</textarea>                                                   => 아무것도 적지 않으면 "여기에 적어주세요"가 표시됨 
+```
+### Button 요소
+- submit, reset, button
+- Vs. `<input type="submit|reset|button>`: 안에 빈태그
+```
+<button type="submit">전송</button>
+<button type="reset">취소</button>   => 안에 내용을 채울 수 있기 때문에 스타일 측면에서 더 유용 / 위의 input 태그와 동일하게 생성 가능 but image는 안됨
+```
+### Label 요소
+- 폼 컨트롤과 연결 시켜주기 위함으로 웹 접근성 향상에 도움이 된다.(필수적)
+```
+<label for="username">이름</label>
+<input type="text" id="username">     => id와 for 속성값을 동일하게 가져가는 것이 중요
+                                      => 이름과 텍스트가 연결됨(위의 두 코드) - 이름을 누르면 텍스트가 선택됨
+<label for="userlocation">사는 곳</label>
+<select id="userlocation">
+    <option>서울</option>
+    ....
+</select>
+```
+### Fieldset, Legend 요소
+- `<fieldset>`: 여러개의 폼을 그룹화하여 구조적으로 만들기 위해 사용
+- `<legend>`: 폼 요소 제목으로 fieldset 요소 내부에 작성
+```
+<fieldset>
+    <legend>필수로 입력해야 하는 정보</legend>
+    ....
+</fieldset>
+<fieldset>
+    <legend>부가적인 정보</legend>
+</fieldset>                         => 폼을 원하는 영역으로 그룹화하여 관리할 수 있음
+```
+### Form 요소
+- 폼 데이터를 그룹화하여 서버에 전송한다 // 묶인 폼 요소는 각 그룹마다의 적절한 전송방식 및 주소로 전송될 수 있게 한다
+- action: 폼 데이터를 처리하기 위한 서버의 주소
+- method: 데이터를 전송하는 방식을 지정(get, post)
+```
+<form action="..." method="   ">
+...
+</form>
+```
+method   
+- get 방식:url에 붙어서 정보 전송 (민감한 정보x)
+- post 방식: 감춰서 정보
