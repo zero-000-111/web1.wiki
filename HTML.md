@@ -30,7 +30,15 @@ HTML(Hyper Text - 링크 Markup Language - 정보를 구조적으로 표현 가�
 ```
 ### (6) 기본 구조
 ```
- 
+<!DOCTYPE html> 
+<html lang="ko"> 
+  <head>       
+    <meta charset="UTF-8">
+    <title>HTML</title> 
+  </head>
+  <body>
+  </body>
+</html>
 ```
 # 2. HTML 태그
 
