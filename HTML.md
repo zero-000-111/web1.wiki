@@ -242,3 +242,46 @@ button
 method   
 - get 방식:url에 붙어서 정보 전송 (민감한 정보x)
 - post 방식: 감춰서 정보
+### 콘텐츠 모델
+1) Metadata   
+  : 콘텐츠의 style(표현), script(동작)을 설정하거나 다른 문서와의 관계 등의 정보를 포함하는 요소   
+예) base, link, meta, noscript,sytle, title
+- head 태그 내에 들어가는 태그들
+2) Flow
+  : 문서에 사용되는 대부분의 요소 (일부 metadata태그들은 제외)
+3) Sectioning
+  : 해당 푸터의 범위를 결정하는 요소, 아웃라인이 있음
+예) article, aside, nav, section
+4) Heading
+  : 섹션에 헤더를 정의하는 요소
+예) h1, h2, h3...
+5) Phrasing
+  : 문서의 텍스트이며 문단 내부 레벨로 마크업 하는 요소
+예) a, abbr, audio, b ...
+6) Embedded
+  : 이미지, 비디오, 플래시 등 외부 컨텐츠를 표현하는 요소 (모두 Phrasing model)
+예) audio, canvas, embed , iframe, img...
+7) Interactive
+  : 사용자와 상호작용 하는 요소
+예) a, button, input, select...
+### 시멘틱(의미론적인) 마크업
+  : 컴퓨터(브라우저)가 잘 이해할 수 있는 코드
+- 의미에 맞는 요소를 사용
+- 문서의 구조화
+- 인간과 기계가 모두 이해할 수 있는 것이 목표
+아래의 코드는 같은 모습을 보이지만 의미가 다르다
+```
+<b>굵은</b> vs <strong>중요한</strong> - strong 태그는 브라우저가 중요한 태그를 굴게 표현해 준 것 뿐
+<i>기울어진</i> vs <em>강조하는</em>
+<u>밑줄친</u> vs <ins>새롭게 추가된</ins>
+<s>중간선이 있는</s> vs <del>삭제된 </del>
+```
+### Block & Inline level
+- block level 요소: 한줄의 하나의 요소를 표시   
+일반적인 모든 요소를 포함하며, div, h1, p, ul, table 등
+- inline level 요소: 한줄의 여러 요소를 표시   
+block level의 자식 요소이며, span, i, img, em, strong 등   
++ block level을 자식으로 가질 수 없으나 a 태그는 예외(html5)
+
+
+
