@@ -1,4 +1,4 @@
-#CSS
+# CSS
 Cascading Style Sheets (스타일 규칙을 정하는 것)
 - html 을 꾸며주는 언어  
 - html이 웹페이지의 정보를 표현한다면, CSS는 html을 보기 좋게 디자인하는 역할  
