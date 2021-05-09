@@ -1,16 +1,16 @@
 #CSS
 Cascading Style Sheets (스타일 규칙을 정하는 것)
-- html 을 꾸며주는 언어
-- html이 웹페이지의 정보를 표현한다면, CSS는 html을 보기 좋게 디자인하는 역할   
+- html 을 꾸며주는 언어  
+- html이 웹페이지의 정보를 표현한다면, CSS는 html을 보기 좋게 디자인하는 역할  
 `http://www.csszengarden.com`
 
 ## CSS 문법
--선택자(selector); h1
--속성(property); color <-> HTML에서는 attribute (서로 다르기 때문에 구별)
--값(value) ; yellow
--선언(declaration) ; color:lyellow
--선언부(declaration block) ; {color:yellow'fontsize:2em}
--규칙(rule set) ; selector와 선언부 그리고 하나의 선언간의 개행 가능
+-선택자(selector); h1  
+-속성(property); color <-> HTML에서는 attribute (서로 다르기 때문에 구별)  
+-값(value) ; yellow  
+-선언(declaration) ; color:lyellow  
+-선언부(declaration block) ; {color:yellow'fontsize:2em}  
+-규칙(rule set) ; selector와 선언부 그리고 하나의 선언간의 개행 가능  
 ```
 h1{color:yellow;font-size:2em;}
 ```
