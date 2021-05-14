@@ -9,7 +9,7 @@
 3) rem: font size of the root element
 4) vw: 1% of viewport's width
 ### CSS 속성 - 색상
--Color
+- Color
 ```
 body{color:black}         색상명으로 선언
 body{color:#000000}       16진수로 선언 (0~9,a~f) 검정색 #00|00|00
