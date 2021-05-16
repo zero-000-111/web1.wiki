@@ -75,3 +75,10 @@ margin: 0 auto (상하에 0, 좌우에 auto)
 margin         O                   O                O               px, %    (% 적용시 top, bottom 의 경우에도
 padding        O                   X                X               px, %     가로축을 기준으로 적용됨)
 ```
+### Height
+`height: auto|length|initial|inherit;`
+```
+height: auto; (기본값)
+height: 100px; (길이)
+height: 50%; (퍼센트, Containing Block-부모 영역의 높이에 대한 백분율)
+```
