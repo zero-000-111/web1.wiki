@@ -152,5 +152,15 @@ body{
 ```
 ### Vertical-Align (수직 정렬)
 `vertical-align: baseline|length|sub|super|top|text-top|middle|bottom|text-bottom|initial|inherit;`
+```
+vertical-align: baseline; (부모 기본 값)
+vertical-align: sub; (부모 아래 첨자 기준선)
+vertical-align: super; (부모 위첨자 기준선)
+...
+```
+- 인라인 요소 또는 테이블 셀 상자의 수직정렬을 지정함 (적용 가능)
+- 대부분의 부모요소에 상대적으로 정렬됨
+
+
 
 
