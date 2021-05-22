@@ -82,7 +82,75 @@ height: auto; (기본값)
 height: 100px; (길이)
 height: 50%; (퍼센트, Containing Block-부모 영역의 높이에 대한 백분율)
 ```
-### CSS 폰트
+## CSS 폰트
+### 타이포그래피 구조
 [타이포그래피 구조](https://blog.kakaocdn.net/dn/HUS2A/btqLvFYsMJ8/qrrpQAsMFm1Q80SE3lRjKK/img.png)
+### Font-Family (글꼴)
+`font-family: family-name|generic-family|initial|inherit;`
+```
+맨 마지막 선언은 generic-family
+font-family: Helvetica, Dotum, '돋움' (한글의 경우 인식 못할 수 도 있기 때문에 영문자 병기), Apple SD Gothic Neo, sans-serif;
+```
+- family-name과 generic-family로 구성
+- family-name은 지정순서로 폰트의 우선순위 결정 (한글 지원 여부)
+- generic-family는 family-name으로 지정한 폰트가 사용자의 컴퓨터에 없을 시 적절한 폰트를 선택할 수 있도록 함
+- body 태그에 선언하면 상속되어 문서 전체에 적용 가능
+- 자식 요소에서 font-family를 재선언하면 부모에 generic family가 선언되어있어도 다시 선언해주어야 한다
+### Line-Height (줄간격)
+`line-height: normal|number|length|initial|inherit;`
+```
+line-height: normal;
+line-height: 2; (숫자만 입력 가능, 폰트사이즈에 대한 상대적 크기-%와 다르게 비율로 상속할 수 있어 유용)
+line-height: 20px;
+line-height: 200%; (%가 상속되는 것이 아닌 %로 계산한 px이 상속됨)
+```
+[Line-height](https://cphinf.pstatic.net/mooc/20180925_292/1537812871995OXjoa_PNG/1234.png)
+### Font-Size
+`font-size: medium|xx-small|x-small|small|large|x-large|xx-large|smaller|larger|length|initial|inherit`
+```
+font-size: xx-large; (절대적 사이즈 - 브라우저마다 다르게 정의되어 있어 활용 잘 안함)
+font-size: smaller;
+font-size: 12px;
+font-size: 0.8em; (상위 요소의 0.8배)
+...
+```
+- 기본값 미지정 시 글꼴의 기본크기는 16px (1em)
+### Font-Weight (글꼴 크기)
+`font-weight: normal|bold|bolder|lighter|number|initial|inherit;`
+```
+font-weight: normal; (400과 같음)
+font-weight: bold; (700과 같음)
+```
+- normal (100~500), bold (600~900)
+### Font-Style (글꼴 스타일)
+`font-style: normal|italic|oblique|initial|inherit`
+### Font-Variant (글꼴 변환-소문자를 작은 대문자 형태로 표현)
+`font-variant: normal|small-caps|initial|inherit`
+- Font-Variant: Small-Caps
+### Font (글꼴 속성의 축약형)
+`font: font-style font-variant font-weight font-size/line-height font-family|caption|icon|menu|message-box|small-caption|status-bar|initial|inherit;`
+- font-size와 font-family는 반드시 선언해야하는 필수 속성
+- 각 속성마다 선언 순서를 지켜야 함 => 실무에서 선호 X
+### 웹 폰트 (@Font-Face)
+- 시스템 폰트: font-family로 선언된 글꼴이 선택되는 경우 (시스템 상에서 제공되는 폰트)
+- 이미지 폰트: 이미지를 잘라서 제공하는 폰트
+- 웹 폰트: 다른 글꼴을 서버에 저장해서 제공하거나 웹 경로를 가져와 import해서 제공함 / 사용자의 로컬환경에 글꼴을 다운받아 적용
+`@font-face {font-properties}`
+```
+@font-face{
+  font-family: webNanumGothic; (사용자 지정 웹 폰트명)
+  src: url(NanumGothic.eot); (적용 될 웹 폰트 경로)
+  font-weight: bold;
+  font-style: italic;
+}
+body{
+  font-family: webNanumGothic;
+}
+- generic-family의 경우, src에서 제공되기 때문에 따로 기재 필요 없음
+[웹 폰트 사용하기](https://wit.nts-corp.com/2017/02/13/4258)
+[웹 글꼴 최적화](https://web.dev/fast/#optimize-webfonts)
+```
+### Vertical-Align (수직 정렬)
+`vertical-align: baseline|length|sub|super|top|text-top|middle|bottom|text-bottom|initial|inherit;`
 
 
