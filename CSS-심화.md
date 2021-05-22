@@ -121,7 +121,7 @@ font-size: 0.8em; (상위 요소의 0.8배)
 font-weight: normal; (400과 같음)
 font-weight: bold; (700과 같음)
 ```
-- normal (100~500), bold (600~900)
+- normal (100-500), bold (600-900)
 ### Font-Style (글꼴 스타일)
 `font-style: normal|italic|oblique|initial|inherit`
 ### Font-Variant (글꼴 변환-소문자를 작은 대문자 형태로 표현)
