@@ -82,3 +82,7 @@ height: auto; (기본값)
 height: 100px; (길이)
 height: 50%; (퍼센트, Containing Block-부모 영역의 높이에 대한 백분율)
 ```
+### CSS 폰트
+[타이포그래피 구조](https://blog.kakaocdn.net/dn/HUS2A/btqLvFYsMJ8/qrrpQAsMFm1Q80SE3lRjKK/img.png)
+
+
