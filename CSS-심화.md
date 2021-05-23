@@ -160,7 +160,86 @@ vertical-align: super; (부모 위첨자 기준선)
 ```
 - 인라인 요소 또는 테이블 셀 상자의 수직정렬을 지정함 (적용 가능)
 - 대부분의 부모요소에 상대적으로 정렬됨
-
-
-
-
+### Text-align (텍스트 정렬)
+```
+text-align:left;
+text-align:right;
+text-align:center;
+text-align:justify; (양끝 정렬)
+```
+- text-align은 inline-level에 적용됨
+- block-level을 text-align으로 정렬할 수 없음 (block-level은 margin: 0 auto로 설정)
+### Text-Indent (텍스트 들여쓰기)
+`text-indent: length|initial|inherit;`
+```
+text-indent: 1em; (문단의 첫줄 들여쓰기, 음수 사용가능)
+text-indent: 40px;
+text-indent: 15% (value는 텍스트를 포함하는 컨테이너 블록의 폭 기준)
+```
+### Text-Decoration (텍스트 장식)
+`text-decoration: text-decoration-line text-decoration-color text-decoration-style|initial|inherit;`
+```
+text-decoration: none;
+text-decoration: overline; (위에 줄)
+text-decoration: underline; (밑줄)
+text-decoration: line-through; (취소선)
+```
+### 단어 관련 속성
+1) white-space:  
+- normal: 자동으로 줄바꿈
+- nowrap:공백이 무시되고 한줄로 쭉 적힘 (말줄임 표현할 때 사용)
+- pre: 코드에 사용한 그대로 화면에 표시할 때 사용
+- pre-line, pre-wrap...
+2) letter-spacing: (자간)  
+- normal: 기본 (0px과 흡사)
+- px (음수값도 사용 가능)
+3) word-spacing: 단어간 간격
+4) word-break: 문자열을 어떻게 자를 것인지에 대한 것
+5) word-wrap: 영역바깥으로 넘어가는 텍스트를 어디서 자를지에 대한 것
+### display (요소의 rendering box 유형을 결정)
+```
+display: none; (화면에 보이지 않음)
+display: inline; (컨텐츠 만큼만 차지)
+display: block; (행을 다 차지)
+display: inline-block; (인라인 요소처럼 (랜더링)배치되지만 block level의 성질을 가짐-같은 행에 여러개 배치 가능 + block 속성 유지)
+display: flex;
+display: inline-flex;
+display: table;
+display: table-cell;
+...
+```
+- Display와 Box model의 관계
+```
+display   width   height   margin   padding   border
+block       O       O        O         O        O
+inline      X       X       좌/우     좌우     좌/우
+inline-     O       O        O         O        O
+block 
+```
+### Visibility (요소를 어떻게 숨길 것이지 결정)
+`visibility: visible|hidden|collapse|initial|inherit`
+```
+visibility: visible; (보임 기본값)
+visibility: hidden; (솜김, 자신의 바스 영역은 유지-margin까지 모두 포함)
+visibility: collapse; (셀간의 경계를 무시하고 숨김-박스영역 없음, 테이블의 행과 열 요소에 적용됨//IE나 Firefox/, 잘 사용 X)
+```
+- display: none; -> 아예 화면에 랜더링 되지 않음, 화면에 보이지 않지만 제공해야 된다면 hidden 사용
+### Float
+`float: none|left|right|initial|inherit;`
+- 요소를 보통의 흐름에서 벗어나 띄워지게 함
+- 주변 텍스트나 인라인요소가 주위를 감싸는 특징이 있음
+- 대부분 요소의 display 값을 block으로 변경함 (예외-inline-table,flex 등)
+### Clear (floating 된 요소의 영향에서 벗어나 다음 행으로 이동)
+`clear: none|left|right|both|initial|inherit;`
+```
+clear: none; (기본값)
+clear: left; (왼쪽 요소 float의 영향에서 벗어남)
+clear: right; (오른쪽 요소 float의 영향에서 벗어남)
+clear: both; (양쪽에 있는 float의 영향에서 모두 벗어남)
+```
+- block-level 요소만 적용 가능 / inline-block은 inline요소기 때문에 적용 X
+```
+자기 집안의 일은 자신이 처리하기 위에 새로운 태그를 마지막에 생성하기도 함
+<span class="" style="display: block; clear:both">
+</span>
+```
