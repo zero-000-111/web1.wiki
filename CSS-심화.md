@@ -258,3 +258,9 @@ left: 10px;
 bottom: -10px;
 right: auto;
 ```
+### z-index (박스가 겹치는 순서를 지정)
+`z-index: auto|number|initial|inherit`
+- position 값이 static이 아닌 경우 지정가능
+- 순서 값이 없을 경우 생성순서에 따라 쌓임
+- 부모가 z-index 값이 있을 경우 부모 안에서만 의미 있음
+- 큰 값이 가장 위쪽. 음수 사용 가능
