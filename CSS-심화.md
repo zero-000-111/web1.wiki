@@ -243,3 +243,18 @@ clear: both; (양쪽에 있는 float의 영향에서 모두 벗어남)
 <span class="" style="display: block; clear:both">
 </span>
 ```
+### Posiition & Offset (요소의 위치를 원하는 곳으로 이동 시킬 때 사용)
+```
+position: static; (기본값, 정상흐름 대로 배열, 좌표설정 안됨, offset에 변화가 일어나지 않음)
+position: relative; (상대위치, 정상흐름 대로 배열/ top + -> 아래로, left + -> 오른쪽으로)
+position: absolute; 절대위치, 정상흐름에서 벗어나 offset 이동 display 값을 block으로 가짐
+, 부모가 상대/절대위치의 기준점이 됨-부모의 position 값이 static인 경우 조상의 position 값이 static이 아닐 때까지 거슬러 올라가 기준으로 삼는다)
+position: fixed; (고정위치, 뷰포트-[화면에 보여지는 영역] 상에서 offset 이동, 부모위치에 영향 안받음)
+```
+ - 좌표값 지정
+```
+top: 50%;
+left: 10px;
+bottom: -10px;
+right: auto;
+```
