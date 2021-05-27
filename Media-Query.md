@@ -46,3 +46,42 @@ expression
 - 가장 많이 사용하는 방법
 2. <link media=""> - <link rel="stylesheet" media="screen and(color)" href="example.css">
 3. @import - @import url(example.css) screen and (color)
+## 실습
+```
+<!DOCTYPE html>
+<html lang="ko'>
+<head>
+  <meta charset="utf-8">
+  <title>Media Queries </title>
+  <style>
+    @Media screen and (max-width:767px){
+        body{background-color:gold;}
+    }
+    @Media screen and (min-width:768px) and (max-width:1024px){
+        body {background-color:lightblue;}
+    }
+    @media screen and (min-width:1025px){
+        body{background-color:lightpink;}    ----> 크게에 따라 배경색상 바꾸기
+    @media print {
+        a {text-decoration:none;}
+        a:after{
+            display: inline;
+            content: "("attr(href)")"
+        }
+
+    }        ---> 웹 페이지를 인쇄하는 경우의 스타일 추가
+  </style>
+</head>
+<body>
+  <p>
+  W3C는 <a href="https://www.wr...">CSS3 미디어쿼리 문서</a>를 2012년 6월에 표준 권고안으로 제정하였습니다
+  </p>
+  <p>
+  또한, 기존의 미디어쿼리 개선 작업을 진행 중이며, 2017년 9월에 <a href="https:...">미디어쿼리 레벨4</a>를 발표했습니다.
+  이 문서는 현재 유력 표준 권고안입니다
+  </p>
+</body>
+</html>
+```
+- [참고 예시 사이트](https://mediaqueri.es/)
+- 뷰포트 이해하기
